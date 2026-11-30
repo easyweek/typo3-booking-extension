@@ -1,0 +1,10 @@
+tt_content.easyweekbooking_form = FLUIDTEMPLATE
+tt_content.easyweekbooking_form {
+  templateName = BookingForm
+  templateRootPaths {
+    0 = EXT:easyweek_booking/Resources/Private/Templates/
+  }
+  dataProcessing {
+    10 = easyweek-booking-form
+  }
+}

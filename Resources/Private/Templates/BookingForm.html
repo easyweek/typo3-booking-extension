@@ -1,0 +1,5 @@
+<html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers" data-namespace-typo3-fluid="true"><f:if condition="{booking}"><f:switch expression="{booking.type}">
+    <f:case value="embed"><iframe src="{booking.url}" title="{booking.title}" style="border: 0; max-width: 100%;" frameborder="0" referrerpolicy="origin" width="{booking.width}" height="{booking.height}"></iframe></f:case>
+    <f:case value="page"><iframe src="{booking.url}" title="{booking.title}" style="border: 0; display: block; width: 100%; height: 100vh; height: -webkit-fill-available; height: 100dvh;" frameborder="0" referrerpolicy="origin"></iframe></f:case>
+    <f:case value="button"><a href="{booking.url}" class="{booking.linkClass}">{booking.text}</a></f:case>
+</f:switch></f:if></html>

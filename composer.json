@@ -1,0 +1,61 @@
+{
+	"name": "easyweek/easyweek-booking",
+	"description": "EasyWeek Booking - Online appointment booking for TYPO3: a floating Book now button on every page and a content element with the EasyWeek booking form.",
+	"license": "GPL-2.0-or-later",
+	"type": "typo3-cms-extension",
+	"keywords": [
+		"TYPO3 CMS",
+		"booking",
+		"appointments",
+		"online booking",
+		"booking widget",
+		"scheduling",
+		"EasyWeek"
+	],
+	"authors": [
+		{
+			"name": "EasyWeek",
+			"homepage": "https://easyweek.io/business"
+		}
+	],
+	"homepage": "https://easyweek.io/business",
+	"support": {
+		"issues": "https://github.com/easyweek/typo3-booking-extension/issues",
+		"source": "https://github.com/easyweek/typo3-booking-extension"
+	},
+	"require": {
+		"php": "^8.2",
+		"typo3/cms-backend": "^13.4 || ^14.3",
+		"typo3/cms-core": "^13.4 || ^14.3",
+		"typo3/cms-fluid": "^13.4 || ^14.3",
+		"typo3/cms-frontend": "^13.4 || ^14.3"
+	},
+	"require-dev": {
+		"phpstan/phpstan": "^2.1",
+		"typo3/coding-standards": "^0.8"
+	},
+	"autoload": {
+		"psr-4": {
+			"EasyWeek\\EasyweekBooking\\": "Classes/"
+		}
+	},
+	"config": {
+		"allow-plugins": {
+			"typo3/class-alias-loader": true,
+			"typo3/cms-composer-installers": true
+		},
+		"bin-dir": ".Build/bin",
+		"sort-packages": true,
+		"vendor-dir": ".Build/vendor"
+	},
+	"extra": {
+		"typo3/cms": {
+			"Package": {
+				"providesPackages": {}
+			},
+			"extension-key": "easyweek_booking",
+			"version": "1.0.0",
+			"web-dir": ".Build/public"
+		}
+	}
+}

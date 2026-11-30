@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+	<file source-language="en" target-language="de" datatype="plaintext" original="EXT:easyweek_booking/Configuration/Sets/EasyweekBooking/labels.xlf" date="2026-11-30T12:00:00Z" product-name="easyweek_booking">
+		<header/>
+		<body>
+			<trans-unit id="label" resname="label">
+				<source>EasyWeek Booking</source>
+				<target>EasyWeek Booking</target>
+			</trans-unit>
+			<trans-unit id="categories.easyweekBooking" resname="categories.easyweekBooking">
+				<source>EasyWeek Booking</source>
+				<target>EasyWeek Booking</target>
+			</trans-unit>
+			<trans-unit id="settings.easyweekBooking.url" resname="settings.easyweekBooking.url">
+				<source>Booking link</source>
+				<target>Buchungslink</target>
+			</trans-unit>
+			<trans-unit id="settings.description.easyweekBooking.url" resname="settings.description.easyweekBooking.url">
+				<source>Copy your booking link from your EasyWeek account: Integrations and Apps › Booking Widget. It looks like `https://booking.easyweek.io/your-company` and must start with https://. [Open my EasyWeek account](https://my.easyweek.io/apps/widget)</source>
+				<target>Kopieren Sie Ihren Buchungslink aus Ihrem EasyWeek-Konto: Integrationen und Apps › Buchungs-Widget. Er sieht aus wie `https://booking.easyweek.io/your-company` und muss mit https:// beginnen. [Mein EasyWeek-Konto öffnen](https://my.easyweek.io/apps/widget)</target>
+			</trans-unit>
+			<trans-unit id="settings.easyweekBooking.floatingButton" resname="settings.easyweekBooking.floatingButton">
+				<source>Floating button</source>
+				<target>Schwebender Button</target>
+			</trans-unit>
+			<trans-unit id="settings.description.easyweekBooking.floatingButton" resname="settings.description.easyweekBooking.floatingButton">
+				<source>Show the booking button in the corner of every page</source>
+				<target>Den Buchungsbutton in der Ecke jeder Seite anzeigen</target>
+			</trans-unit>
+			<trans-unit id="settings.easyweekBooking.buttonText" resname="settings.easyweekBooking.buttonText">
+				<source>Button text</source>
+				<target>Button-Text</target>
+			</trans-unit>
+			<trans-unit id="settings.easyweekBooking.showText" resname="settings.easyweekBooking.showText">
+				<source>Show the text next to the icon</source>
+				<target>Den Text neben dem Symbol anzeigen</target>
+			</trans-unit>
+			<trans-unit id="settings.easyweekBooking.position" resname="settings.easyweekBooking.position">
+				<source>Button position</source>
+				<target>Position des Buttons</target>
+			</trans-unit>
+			<trans-unit id="settings.easyweekBooking.buttonBackground" resname="settings.easyweekBooking.buttonBackground">
+				<source>Button colour</source>
+				<target>Farbe des Buttons</target>
+			</trans-unit>
+			<trans-unit id="settings.description.easyweekBooking.buttonBackground" resname="settings.description.easyweekBooking.buttonBackground">
+				<source>A hex colour such as #58B44B. Leave it empty for the EasyWeek green.</source>
+				<target>Eine Hex-Farbe wie #58B44B. Leer lassen für das EasyWeek-Grün.</target>
+			</trans-unit>
+		</body>
+	</file>
+</xliff>

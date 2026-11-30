@@ -1,0 +1,5 @@
+/.Build/
+/.php-cs-fixer.cache
+/Documentation-GENERATED-temp/
+/composer.lock
+/var/

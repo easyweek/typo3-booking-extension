@@ -1,0 +1,23 @@
+services:
+  _defaults:
+    autowire: true
+    autoconfigure: true
+    public: false
+
+  EasyWeek\EasyweekBooking\:
+    resource: '../Classes/*'
+    exclude:
+      - '../Classes/Configuration/BookingLink.php'
+      - '../Classes/Configuration/WidgetSettings.php'
+
+  EasyWeek\EasyweekBooking\DataProcessing\BookingFormProcessor:
+    tags:
+      - name: 'data.processor'
+        identifier: 'easyweek-booking-form'
+
+  # Created by GeneralUtility::makeInstance(), which only finds public services.
+  EasyWeek\EasyweekBooking\Backend\Preview\BookingFormPreviewRenderer:
+    public: true
+
+  EasyWeek\EasyweekBooking\Evaluation\BookingLinkEvaluation:
+    public: true

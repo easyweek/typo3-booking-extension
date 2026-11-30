@@ -1,0 +1,33 @@
+# Labels and descriptions come from labels.xlf next to this file.
+categories:
+  easyweekBooking: ~
+
+settings:
+  easyweekBooking.url:
+    type: string
+    default: ''
+    category: easyweekBooking
+  easyweekBooking.floatingButton:
+    type: bool
+    default: true
+    category: easyweekBooking
+  easyweekBooking.buttonText:
+    type: string
+    default: 'Book now'
+    category: easyweekBooking
+  easyweekBooking.showText:
+    type: bool
+    default: true
+    category: easyweekBooking
+  easyweekBooking.position:
+    type: string
+    default: right
+    category: easyweekBooking
+    # TYPO3 13 shows these labels as they are, only TYPO3 14 could translate them.
+    enum:
+      right: 'Bottom right'
+      left: 'Bottom left'
+  easyweekBooking.buttonBackground:
+    type: string
+    default: ''
+    category: easyweekBooking

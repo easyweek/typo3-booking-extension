@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+	<file source-language="en" datatype="plaintext" original="EXT:easyweek_booking/Resources/Private/Language/locallang_db.xlf" date="2026-11-30T12:00:00Z" product-name="easyweek_booking">
+		<header/>
+		<body>
+			<trans-unit id="tt_content.CType.easyweekbooking_form" resname="tt_content.CType.easyweekbooking_form">
+				<source>EasyWeek booking form</source>
+			</trans-unit>
+			<trans-unit id="tt_content.CType.easyweekbooking_form.description" resname="tt_content.CType.easyweekbooking_form.description">
+				<source>Online booking with EasyWeek: a booking form inside the page, a full booking page or a link that opens the booking form.</source>
+			</trans-unit>
+			<trans-unit id="tt_content.tx_easyweekbooking_type" resname="tt_content.tx_easyweekbooking_type">
+				<source>Show as</source>
+			</trans-unit>
+			<trans-unit id="tt_content.tx_easyweekbooking_type.embed" resname="tt_content.tx_easyweekbooking_type.embed">
+				<source>Booking form inside the page</source>
+			</trans-unit>
+			<trans-unit id="tt_content.tx_easyweekbooking_type.page" resname="tt_content.tx_easyweekbooking_type.page">
+				<source>Booking form over the full height of the screen</source>
+			</trans-unit>
+			<trans-unit id="tt_content.tx_easyweekbooking_type.button" resname="tt_content.tx_easyweekbooking_type.button">
+				<source>Link that opens the booking form</source>
+			</trans-unit>
+			<trans-unit id="tt_content.tx_easyweekbooking_url" resname="tt_content.tx_easyweekbooking_url">
+				<source>Booking link</source>
+			</trans-unit>
+			<trans-unit id="tt_content.tx_easyweekbooking_url.description" resname="tt_content.tx_easyweekbooking_url.description">
+				<source>Leave it empty to use the booking link from the site settings. Any deeper booking link works here: a location, a service, a specialist, a gift card, a membership.</source>
+			</trans-unit>
+			<trans-unit id="tt_content.palette.easyweekbooking_size" resname="tt_content.palette.easyweekbooking_size">
+				<source>Size of the form</source>
+			</trans-unit>
+			<trans-unit id="tt_content.tx_easyweekbooking_width" resname="tt_content.tx_easyweekbooking_width">
+				<source>Width in pixels</source>
+			</trans-unit>
+			<trans-unit id="tt_content.tx_easyweekbooking_height" resname="tt_content.tx_easyweekbooking_height">
+				<source>Height in pixels</source>
+			</trans-unit>
+			<trans-unit id="tt_content.tx_easyweekbooking_text" resname="tt_content.tx_easyweekbooking_text">
+				<source>Link text</source>
+			</trans-unit>
+			<trans-unit id="tt_content.tx_easyweekbooking_title" resname="tt_content.tx_easyweekbooking_title">
+				<source>Title of the form</source>
+			</trans-unit>
+			<trans-unit id="tt_content.tx_easyweekbooking_title.description" resname="tt_content.tx_easyweekbooking_title.description">
+				<source>Screen readers read it as the name of the form.</source>
+			</trans-unit>
+		</body>
+	</file>
+</xliff>
