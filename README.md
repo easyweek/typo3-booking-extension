@@ -2,6 +2,8 @@
 
 TYPO3 extension that adds [EasyWeek](https://easyweek.io/business) online appointment booking to your site: a floating "Book now" button on every page, a booking form inside any page, a full booking page, and booking links. Clients book a service, a specialist and a free time without leaving your site.
 
+![The EasyWeek booking form opened on top of a website page](https://userstatic.com/f/34655d89-8c98-4e88-a628-434a0ff1e104.png)
+
 - **Extension key:** `easyweek_booking`, Composer package `easyweek/easyweek-booking`
 - **Manual:** the [Documentation](Documentation/Index.rst) folder of this repository
 - **Widget reference:** [Booking widget for developers](https://support.easyweek.io/hc/en-us/articles/19318693889076)
