@@ -4,7 +4,8 @@ TYPO3 extension that adds [EasyWeek](https://easyweek.io/business) online appoin
 
 ![The EasyWeek booking form opened on top of a website page](https://userstatic.com/f/34655d89-8c98-4e88-a628-434a0ff1e104.png)
 
-- **Extension key:** `easyweek_booking`, Composer package `easyweek/easyweek-booking`
+- **TYPO3 Extension Repository:** [extensions.typo3.org/extension/easyweek_booking](https://extensions.typo3.org/extension/easyweek_booking)
+- **Extension key:** `easyweek_booking`, Composer package [`easyweek/easyweek-booking`](https://packagist.org/packages/easyweek/easyweek-booking)
 - **Manual:** the [Documentation](Documentation/Index.rst) folder of this repository
 - **Widget reference:** [Booking widget for developers](https://support.easyweek.io/hc/en-us/articles/19318693889076)
 - **Other ways to add the widget:** [easyweek/widget-example-integration](https://github.com/easyweek/widget-example-integration)
